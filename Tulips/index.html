@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Tulips</title>
+    <link rel="icon" href="tulips_icon.png">
+    <link rel="stylesheet" href="paint.css">
+</head>
+<body>
+    <nav id="mode-bar" class="mode-bar" aria-label="Tulip arrangement mode">
+        <button class="mode-btn is-active" type="button" data-mode="pot">A POT OF</button>
+        <button class="mode-btn" type="button" data-mode="single">SINGLE STEM</button>
+        <button class="mode-btn" type="button" data-mode="bouquet">BOUQUET</button>
+    </nav>
+
+    <canvas id="pixel-stage" aria-hidden="true"></canvas>
+
+    <button id="reset-view-btn" type="button" aria-hidden="true">FULL VIEW</button>
+    <button id="regrow-btn" type="button">REGROW</button>
+    <button id="pause-btn" type="button">PAUSE</button>
+    <button id="lobby-btn" type="button">LOBBY</button>
+    <button id="fullscreen-btn" type="button">FULLSCREEN</button>
+    <button id="exit-fs-btn" type="button">EXIT</button>
+    <script src="animation.js"></script>
+    <script src="fullscreen.js"></script>
+    <footer>PLANTED BY YOHAN</footer>
+</body>
+</html>
